@@ -1,0 +1,121 @@
+.corps {
+  background-color: rgb(25, 23, 23);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.header {
+  background: #4a4fd1;
+  padding: 100px;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  font-size: 20px;
+  width: 32%;
+  margin-left: 35%;
+}
+.heure {
+}
+.barre-haut {
+  display: flex;
+  margin-left: 195px;
+  font-size: 15px;
+  margin-top: -119px;
+  gap: 8px;
+}
+.Icone {
+  margin-left: -90px;
+}
+.trans {
+  border-radius: 10px;
+  width: 30%;
+  height: 20%;
+  padding: 5px;
+  margin-left: 35%;
+  margin-top: -60px;
+  background: white;
+}
+.ligne1 {
+  display: flex;
+  gap: 10px;
+  padding: 60px;
+  margin-left: 30px;
+}
+.ligne2 {
+  display: flex;
+  gap: 25px;
+  padding: 1px;
+  margin-left: 90px;
+}
+.fiel {
+  width: 33%;
+  padding: 8px;
+  margin-left: 35%;
+  background-color: rgba(243, 241, 241, 0.936);
+  border: none;
+}
+.envoie {
+  border-radius: 3px;
+  width: 33%;
+  padding: 10px;
+  margin-left: 35%;
+  background-color: white;
+}
+.positive {
+  color: rgb(0, 70, 128);
+  margin-left: 80%;
+  margin-top: -15px;
+}
+.negative {
+  color: #2f2f7a;
+  margin-left: 80%;
+  margin-top: -15px;
+}
+.carte {
+  border-radius: 15px;
+  margin-left: 40%;
+  display: flex;
+  margin-top: -130px;
+}
+.menu-item {
+  text-align: center;
+  font-size: 22px;
+}
+
+.menu-item span {
+  display: block;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.transaction h4 {
+  font-size: 14px;
+  color: #2f2f7a;
+}
+.fa-user {
+  color: rgb(24, 24, 220);
+}
+.fa-basket-shopping {
+  color: rgba(214, 143, 3, 0.491);
+}
+.fa-mobile-button {
+  color: aqua;
+}
+.fa-landmark {
+  color: red;
+}
+.fa-credit-card {
+  color: violet;
+}
+.fa-gift {
+  color: rgb(84, 156, 122);
+}
+.fa-vault {
+  color: rgb(236, 60, 184);
+}
+.fa-bus {
+  color: orange;
+}
